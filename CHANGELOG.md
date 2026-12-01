@@ -8,6 +8,8 @@
 
 ## [Unreleased]
 
+## [1.0.0] - 2026-12-01
+
 ### 新增
 
 - 矩形树图（Treemap）可视化磁盘占用，默认从根目录 `/` 开始。
@@ -37,4 +39,6 @@
 - `Scripts/package.sh` 一键产出 `.app`、`.dmg` 与 `.pkg`，含图标生成与 ad-hoc 签名。
 - `Scripts/benchmark_concurrency.swift` 提供 1/2/4/8/16 并发度对比基准测试。
 
-[Unreleased]: https://github.com/steven0lisa/file-size-treemap/commits/main
+[Unreleased]: https://github.com/steven0lisa/file-size-treemap/compare/v1.0.0...HEAD
+[1.0.0]: https://github.com/steven0lisa/file-size-treemap/releases/tag/v1.0.0
+
