@@ -1,0 +1,26 @@
+# ---- 构建产物 ----
+.build/
+build/
+dist/
+*.dmg
+*.pkg
+*.icns
+*.iconset/
+
+# ---- 本地/个人数据（不入库）----
+.workbuddy/
+.v2c/
+.video_agent/
+.claude/
+.DS_Store
+*.log
+*.swp
+
+# ---- Xcode ----
+xcuserdata/
+*.xcworkspace/xcshareddata/
+DerivedData/
+
+# ---- 编辑器 ----
+.idea/
+.vscode/
