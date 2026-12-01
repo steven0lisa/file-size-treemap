@@ -21,7 +21,7 @@ DIST_DIR="$ROOT/dist"
 APP="$BUILD_DIR/DiskTreemap.app"
 CONTENTS="$APP/Contents"
 
-echo "==> 构建 Release 二进制（版本 $VERSION / build $BUILD_NUMBER）"
+echo "==> 构建 Release 二进制（版本 $VERSION / build ${BUILD_NUMBER}）"
 swift build -c release --disable-sandbox
 BIN_DIR="$(swift build -c release --show-bin-path --disable-sandbox)"
 test -x "$BIN_DIR/DiskTreemap" || { echo "找不到可执行文件"; exit 1; }

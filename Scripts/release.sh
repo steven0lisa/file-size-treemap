@@ -73,7 +73,7 @@ bump_version() {
 if git rev-parse -q --verify "refs/tags/v$CURRENT" >/dev/null; then
   [ "$BUMP" = "none" ] && die "v$CURRENT 已发布，请选择 patch/minor/major 递增"
   NEW="$(bump_version "$CURRENT" "$BUMP")"
-  echo "已有 tag v$CURRENT，按 $BUMP 递增 → v$NEW"
+  echo "已有 tag v${CURRENT}，按 $BUMP 递增 → v$NEW"
 else
   NEW="$CURRENT"
   echo "v$CURRENT 尚未发布，按当前版本发布 → v$NEW"
@@ -84,7 +84,7 @@ if git rev-parse -q --verify "refs/tags/v$NEW" >/dev/null; then
 fi
 
 # ---------- 归档 changelog ----------
-step "归档 CHANGELOG（v$NEW）"
+step "归档 CHANGELOG（v${NEW}）"
 python3 Scripts/changelog.py promote "$NEW"
 echo "$NEW" > VERSION
 
